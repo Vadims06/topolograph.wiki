@@ -113,7 +113,7 @@ bit B = 1                      ;area border router
 | AREA |  |  | No |
 | ADV_ROUTER_ID |  | 192.1.1.3 from `Advertising Router` | Yes |
 | SUBNET | Required | 192.1.4.0 from `Link ID` | Yes |
-| SUBNET_MASK | Required | 0xffffff00 from `Link Data` but generally it's in DEC format| Yes |
+| SUBNET_MASK | Required | 0xffffff00 from `Link Data` but generally it's in DEC format. Both variants are acceptable /24 and 255.255.255.0| Yes |
 | METRIC | Required | 2 | Yes |  
   
 [cisco_ios_show_ip_ospf_database_router_stub.textfsm](https://github.com/Vadims06/topolograph/blob/master/textfsm_templates/cisco_ios_show_ip_ospf_database_router_stub.textfsm)
