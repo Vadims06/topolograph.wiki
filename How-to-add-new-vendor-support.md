@@ -15,7 +15,7 @@ In order to visualize OSPF network there are **two** important LSAs - **Router L
 ```
 
 For us we need to take Link Type 1, 2 (it's mandatory) and highly desirable to know about all terminated networks in OSPF. That's why we take into account Link type 3 too. All in all, for adding new vendor to Topolograph we need to build five (5) textfsm templates. They are:
-No | TextFSM name | LSA name | Purpose | Is Mandatory 
+|No | TextFSM name | LSA name | Purpose | Is Mandatory 
 | ------ | ------ | ------ | ------ | ------ |
 | 1 | <vendor_name>\_<os_name>\_<command>\_router\_p2p.tpl | Router LSA type 1 | LSA describes adjacency through p2p links | Yes |
 | 2 | <vendor_name>\_<os_name>\_<command>\_router\_transit.tpl | Router LSA type 2 | LSA describes adjacency through broadcast media | Yes |
